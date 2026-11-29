@@ -1,4 +1,7 @@
-import Etudiant, { Etablissement as Etab, info } from './etudiant.js';
+import Etudiant, { Etablissement, info } from './etudiant.js';
 
-const etd1 = new Etudiant('Rami', 33);
-console.log(`${info(etd1)} Etablissement: ${Etab}`);
+const etudiant = new Etudiant('Rami', 33);
+
+document.querySelector('#etudiant').textContent = info(etudiant);
+document.querySelector('#etablissement').textContent =
+  `Établissement : ${Etablissement}`;
